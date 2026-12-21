@@ -4,7 +4,7 @@ exec at UQ Reality Labs
 ### personal projects/tools
 
 - **[termeownal](https://github.com/ericliswan/termeownal)**: instagram dms in your terminal (you can use this when you needa lock in and cant scroll)
-- **[macrolog](https://github.com/ericliswan/macrolog)**: tell claude what you ate and itll connect to this mcp and track your macros
+- **[macrolog](https://github.com/ericliswan/macrolog)**: tell claude what you ate and itll connect to this mcp and track your macros on a local dashboard
 - **[keyward](https://github.com/ericliswan/keyward)**: CLI password manager in rust (pretty much just used this to practice ai development workflows)
 
 ### hackathons projects
